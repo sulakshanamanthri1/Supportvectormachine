@@ -4,3 +4,4 @@ numpy
 scikit-learn
 matplotlib
 seaborn
+https://sulakshanamanthri1-supportvectormachine-app-6dciah.streamlit.app/
